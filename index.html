@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kirill Suleac Portfolio</title>
+
+    <!-- All imports -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+    <!-- Sidebars -->
+
+    <!-- Right sidebar, has social media links-->
+    <aside class="sidebar sidebar-right" id = "sidebar-r">
+        <div>
+            <h6>Connect</h6>
+            <div class="social-links">
+                <a href="#" class="social-link" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                <a href="#" class="social-link" title="GitHub"><i class="bi bi-github"></i></a>
+                <a href="#" class="social-link" title="Email"><i class="bi bi-envelope"></i></a>
+                <a href="#" class="social-link" title="Twitter"><i class="bi bi-twitter"></i></a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Left sidebar, has navigation links -->
+    <aside class="sidebar sidebar-left" id="sidebar-l">
+        <div>
+            <h6>Quick Navigation</h6>
+            <ul class="nav flex-column">
+                <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+                <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="#work">Work Placement</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact Me</a></li>
+                <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>
+            </ul>
+        </div>
+    </aside>
+
+    
+    <!-- Main navigation bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#hero">
+                 Kirill Suleac
+            </a>
+            <button onclick = "sidebarToggle()" class="btn btn-primary btn-sm" >Sidebar Toggle</button>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#work">Work Placement</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact Me</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#hobbies">Hobbies</a></li>`
+                    <button onclick = "copyLink()" class="btn btn-primary btn-sm" >Copy Link</button>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <main>
+        <!-- Hero element, introduction to portfolio-->
+        <section id="hero" class="section-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto text-start">
+                        <div class="card-item">
+                            <div class="row align-items-center">
+                                <div class="col-md-4 text-center mb-4 mb-md-0">
+                                    <img src="./images/TUDublin_RGB_square.jpg" alt="TUD Logo" class="hero-logo img-fluid" style="max-width: 250px;">
+                                </div>
+                                <div class="col-md-8">
+                                    <h1 class="display-4 fw-bold mb-3">Kirill Suleac</h1>
+                                    <p class="lead mb-4">Welcome to my website. This page serves to be a portfolio of myself, my work and my achievements. You will find information about what I have done over the pas few years during college hours and outside of them</p>
+                                    <p>As of now I am a student at TUD Dublin in the Tallaght campus, studying computing with software development at 4th year.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About section -->
+        <section id="about" class="about-section section-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto text-start">
+                        <h2 class="display-5 fw-bold mb-5 section-title">About Me</h2>
+                        <div class="row">
+                            <div class="col-md-6 mb-4">
+                                <div class="about-card">
+                                    <h4 class="fw-bold mb-3">Who I Am</h4>
+                                    <p>I am an aspiring software developer with an interest in subjects such as full stack development, development of web apps, and creating of games. I am someone who always works hard to achieve my goals and am constanly learning to keep myself up to date. Everyday I make sure I am improving</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <div class="about-card">
+                                    <h4 class="fw-bold mb-3">My Focus</h4>
+                                    <p>As of now, I am studying computing with software development in college and im in my 4th year. Over the years I've learned many different languages but my primary focus is sharpening my skills in high usage languages and frameworks such as Java, Springboot, Javascript and Angular. Whenever I am not studying or working on my academic goals, I spend time researching and testing out game development, primarily in unity using C#</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education section -->
+        <section id="education" class="section-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto text-start">
+                        <h2 class="display-5 fw-bold mb-5 section-title">Education</h2>
+                        <div class="row">
+                            <div class="col-md-6 mb-4">
+                                <div class="card-item">
+                                    <h4 class="fw-bold mb-2">Second Year Grades</h4>
+                                    <p class="text-muted mb-3">Software Development 3: A</p>
+                                    <p class="text-muted mb-3">Software Quality Assurance and Testing: C</p>
+                                    <p class="text-muted mb-3">Network Fundementals: B</p>
+                                    <p class="text-muted mb-3">Advanced Database Technologies: B</p>
+                                    <p class="text-muted mb-3">Discrete Mathematics 2: B</p>
+                                    <p class="text-muted mb-3">Software Development 4: A</p>
+                                    <p class="text-muted mb-3">Routing and Switching Essentials: B</p>
+                                    <p class="text-muted mb-3">Client-Side Web Development: C</p>
+                                    <p class="text-muted mb-3">Management Science: B</p>
+                                    <p class="text-muted mb-3">Database Admin and Analysis: B</p>
+                                    <p class="text-muted mb-3">Information Security: C</p>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-4">
+                                <div class="card-item">
+                                    <h4 class="fw-bold mb-2">Third Year Grades</h4>
+                                    <p class="text-muted mb-3">Operating Systems: B</p>
+                                    <p class="text-muted mb-3">Big Data Technologies: C</p>
+                                    <p class="text-muted mb-3">Server Side Web Development: B</p>
+                                    <p class="text-muted mb-3">Digital Transformation: B</p>
+                                    <p class="text-muted mb-3">Sustainable Data Structures: A</p>
+                                    <p class="text-muted mb-3">Experiental Learning (Placement): A</p>
+                                    <p class="text-muted mb-3">Project: B</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects section -->
+        <section id="projects" class="section-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto text-start">
+                        <h2 class="display-5 fw-bold mb-5 section-title">Projects</h2>
+
+                        <div class="card-item mb-5">
+                            <h3 class="mb-3">Django Web App: Group Project</h3>
+                            <p class="text-muted"><strong>Year:</strong> 2nd Year <br /> <strong>Team Size:</strong> 4 members</p>
+                            <p>Our task was to create a django based web application where we had to use a REST API for data communication between the front-end and back-end. Our idea was an online store that sold and rented movies and dvds. We had many features implemented such as a stock system, cart and purchase system, accounts systems along with multiple accounts types, and a lot more</p>
+                        </div>
+
+                        <div class="card-item">
+                            <h3 class="mb-3">Mini Platformer Game: Individual Project</h3>
+                            <p class="text-muted"><strong>Type:</strong> Individual</p>
+                            <p class="text-muted">While I had some free time, I decided to create a platformer game to test my Unity and C# skills. It was farily basic involving a player character that could move and jump and die to many obstacles, the goal of the game was to beat as many levels as you could with infinite lives which allowed the level design to be quite tough.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work placement section -->
+        <section id="work">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto text-start">
+                        <h2 class="display-5 fw-bold mb-5 section-title">Work Placement</h2>
+
+                        <div class="card-item mb-5">
+                            <h3 class="mb-2">Software Development Intern</h3>
+                            <p class="text-muted mb-1"><strong>Company:</strong> Fidelity International</p>
+                            <p class="text-muted mb-4"><strong>Duration:</strong> January 2026 - September 2026</p>
+                            <p>During my internship at Fidelity Investments, I joined the Digital Guidance 1 team, which was focused on creating and upkeeping their apps for a huge business website named Wealthcentral</p>
+                            <p>Common Tasks Included:</p>
+                            <ul class="list">
+                                <li>Created many new UI features for the Wealthcentral apps using TypeScript</li>
+                                <li>Did a lot of work on automation testing in Selenium</li>
+                                <li>Helped port over the Selenium E2E tests over to the Playwright framework</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills section -->
+        <section id="skills" class="section-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto text-start">
+                        <h2 class="display-5 fw-bold mb-5 section-title">Skills</h2>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-4">
+                                <div class="card-item">
+                                    <h4 class="fw-bold mb-3">Frontend Development</h4>
+                                    <ul class="list">
+                                        <li>HTML & CSS</li>
+                                        <li>JavaScript</li>
+                                        <li>TypeScript</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6 mb-4">
+                                <div class="card-item">
+                                    <h4 class="fw-bold mb-3">Backend Development</h4>
+                                    <ul class="list">
+                                        <li>Java</li>
+                                        <li>REST API</li>
+                                        <li>SQL Databases</li>
+                                        <li>Git</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6 mb-4">
+                                <div class="card-item">
+                                    <h4 class="fw-bold mb-3">Software Tools</h4>
+                                    <ul class="list">
+                                        <li>Git & GitHub</li>
+                                        <li>Visual Studio Code</li>
+                                        <li>Docker</li>
+                                        <li>Linux Command Line</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6 mb-4">
+                                <div class="card-item">
+                                    <h4 class="fw-bold mb-3">Soft Skills</h4>
+                                    <ul class="list">
+                                        <li>Problem Solving</li>
+                                        <li>Team Collaboration</li>
+                                        <li>Project Management</li>
+                                        <li>Continuous Learning</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact section -->
+        <section id="contact">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto text-start">
+                        <h2 class="display-5 fw-bold mb-5 section-title">Contact Me</h2>
+                        <div class="card-item text-center">
+                            <p class="lead mb-4">Click the button below to contact me any way you wish, I'm always open for a chat.</p>
+                            <button class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#contactModal">Contact Me</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hobbies section -->
+        <section id="hobbies" class="section-light">
+            <div class="container">
+                <div class="row">
+                    <div class="col-lg-10 mx-auto text-start">
+                        <h2 class="display-5 fw-bold mb-5 section-title">Hobbies & Interests</h2>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-4">
+                                <div class="card-item">
+                                    <h4 class="fw-bold mb-3">Online Gaming</h4>
+                                    <p>Whenever I am not spending my time studying or working on personal projects, I like to relax by playing plenty of video games online, I typically spend most time gaming on PC as it is my preferred platform.</p>
+                                </div>
+                            </div>
+
+                            <div class="col-md-6 mb-4">
+                                <div class="card-item">
+                                    <h4 class="fw-bold mb-3">Personal Mini Projects</h4>
+                                    <p>I like to set aside some time to make small projects over time as I find it enjoyable. An advantage to doing these smaller projects is that I always get to learn new things while not limiting myself to working on something so large for so long</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Contact modal -->
+    <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <h2 class="display-8 fw-bold mb-5 section-title p-3">Contact Details</h2>
+                <div class="modal-body">
+                    <div class="mb-4">
+                        <h6 class="fw-bold mb-2">Email</h6>
+                        <p><a href="mailto:kirill.suleac@gmail.com">kirill.suleac@gmail.com</a></p>
+                    </div>
+                    <div class="mb-4">
+                        <h6 class="fw-bold mb-2">Phone</h6>
+                        <p><a href="tel:+353123456789">+353 (1) 234-5678</a></p>
+                    </div>
+                    <div class="mb-4">
+                        <h6 class="fw-bold mb-2">Location</h6>
+                        <p>Dublin, Ireland</p>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
